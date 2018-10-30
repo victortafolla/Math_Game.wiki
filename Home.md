@@ -1,0 +1,1 @@
+<h1> Welcome!</h1>  Creating a Math game website for my little ones.  Currently focusing on addition and soon going to focus on subtraction.  My goal is to be proficient in JavaScript, while adapting and learning new ways in HTML and CSS.  Along this journey my little ones will learn math and some basic computer skills! 
